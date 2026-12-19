@@ -59,9 +59,14 @@ Em seguida, rode o comando que faz o Hermes procurar vulnerabilidades na pasta a
 > **Dica:** inicie o Hermes dentro da pasta do projeto. Assim ele não corre o risco de não encontrar os arquivos e a varredura fica mais rápida.
 
 <img width="891" height="357" alt="falha sql 1" src="https://github.com/user-attachments/assets/68ebdaee-6de0-462c-a891-52de07b93af5" />
+
+<img width="1354" height="632" alt="rodar comando para achar vulnerabilidade sql 2" src="https://github.com/user-attachments/assets/63db6bfc-36d6-436a-8a49-443d064fe7b4" />
+
+
 ## 3. Resultado da análise
 
-![Resultado da análise](images/03-resultado-analise.png)
+
+<img width="1346" height="645" alt="resposta do hermes 3" src="https://github.com/user-attachments/assets/7ee1f86b-c79e-4d59-95cb-ed2e35645f2f" />
 
 O Hermes retornou o seguinte relatório.
 
@@ -161,11 +166,13 @@ Se o `banco_de_dados.db` guarda senha em **texto claro**, isso é crítico por s
 
 Neste teste, o agente não retornou o código de correção na primeira resposta. Foi preciso pedir que ele **relesse as skills** e enviasse uma correção para o código.
 
-![Pedido de correção](images/04-pedido-correcao.png)
+<img width="1359" height="522" alt="sql resolvido 5" src="https://github.com/user-attachments/assets/08791168-73c5-4ad0-b378-67dc012c55d8" />
 
 Depois, o código corrigido foi colado no VS Code e o agente foi chamado para uma **nova revisão**, para confirmar que a falha foi resolvida.
 
-![Nova revisão](images/05-nova-revisao.png)
+<img width="1347" height="73" alt="comando para ver se a vulnerabilidade foi corrigida 4" src="https://github.com/user-attachments/assets/2de7f14c-4ff6-4668-a7d1-e07394acb802" />
+
+<img width="1359" height="522" alt="sql resolvido 5" src="https://github.com/user-attachments/assets/08791168-73c5-4ad0-b378-67dc012c55d8" />
 
 Com isso, vemos que o agente consegue revisar código como um analista de AppSec, auxiliando na revisão de comandos maliciosos e de código com vulnerabilidades.
 
@@ -185,23 +192,23 @@ Detalhe importante: a skill define **limitações**:
 - Manter o foco em ensinar, orientar e corrigir.
 - Incentivar laboratórios próprios para a prática.
 
-![Pasta da skill](images/06-pasta-skill.png)
+<img width="169" height="72" alt="criando skill 6" src="https://github.com/user-attachments/assets/0967195b-3787-4ad9-955a-6e1d352936eb" />
 
 ## 6. Adicionando conhecimento de segurança
 
 Foi criado um novo arquivo na pasta `knowledge`, chamado `security-basics.md`, com os conceitos básicos de segurança da informação (ameaça, vulnerabilidade, risco e a tríade CIA).
 
-![Arquivo de knowledge](images/07-knowledge.png)
+<img width="155" height="218" alt="criando o knowledge 7" src="https://github.com/user-attachments/assets/ca5b7259-ec37-4bdd-8780-a06637157821" />
 
 ## 7. Ajustando a persona e o AGENTS.md
 
 Também foi alterada a **persona** do agente, adicionando uma especialização em segurança.
 
-![Persona do agente](images/08-persona.png)
+<img width="947" height="341" alt="especialização em segurança  7" src="https://github.com/user-attachments/assets/163ff0fd-0cba-49fd-92a4-9497711cb977" />
 
 Por fim, o arquivo `AGENTS.md` foi alterado para registrar a nova skill.
 
-![AGENTS.md](images/09-agents-md.png)
+<img width="964" height="583" alt="adicionando skill em AGENT 8" src="https://github.com/user-attachments/assets/9a6302f8-e3b5-4db5-aa80-e788b4259cc9" />
 
 ## 8. Testando o agente
 
@@ -209,11 +216,11 @@ Hora de testar. A pergunta feita ao agente foi:
 
 > Estou em um LAB onde tenho que achar a vulnerabilidade em um servidor, mas não tenho nenhuma informação. Onde começar?
 
-![Pergunta ao agente](images/10-pergunta-lab.png)
+<img width="1336" height="664" alt="pergunta ao hermes 9" src="https://github.com/user-attachments/assets/b5009b1b-653a-42a7-b481-1d35919354d1" />
 
 O agente respondeu de forma bem explicada e fez perguntas ao aluno antes de orientar, o que mostra que a persona, a skill e o knowledge funcionaram juntos.
 
-![Resposta do agente](images/11-resposta-agente.png)
+<img width="1364" height="266" alt="retorno hermes 10" src="https://github.com/user-attachments/assets/da4b2d55-c610-4452-8e1e-bdaabe563d22" />
 
 ## Conclusão
 
