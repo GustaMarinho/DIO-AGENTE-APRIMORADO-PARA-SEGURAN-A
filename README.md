@@ -50,12 +50,6 @@ O fluxo do projeto é:
 - As skills do repositório disponíveis para o Hermes aprender.
 - Um editor de código, como o VS Code.
 
-## 1. Preparando o agente
-
-Depois de instalar o Hermes, faça com que ele aprenda as skills que estão no repositório. A partir daí ele está pronto para uso.
-
-![Preparando o agente](images/01-codigo-vulneravel.png)
-
 ## 2. Primeiro teste: SQL Injection
 
 Para o primeiro teste, desenvolva um código com uma falha de SQL Injection para o agente analisar.
@@ -64,8 +58,7 @@ Em seguida, rode o comando que faz o Hermes procurar vulnerabilidades na pasta a
 
 > **Dica:** inicie o Hermes dentro da pasta do projeto. Assim ele não corre o risco de não encontrar os arquivos e a varredura fica mais rápida.
 
-![Comando de análise](images/02-comando-analise.png)
-
+<img width="891" height="357" alt="falha sql 1" src="https://github.com/user-attachments/assets/68ebdaee-6de0-462c-a891-52de07b93af5" />
 ## 3. Resultado da análise
 
 ![Resultado da análise](images/03-resultado-analise.png)
